@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+  <nav> <h1>Paradoxe Makwisa</h1>
+  </header>
+  <main>
+  </nav>
+  <img src="image/logo.png">
+  <button class="btn">Accueil</button>
+  <div id="accueil">
+    <div class="icone">
+   <svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 448 512"
+     width="24"
+     height="24"
+     fill="currentColor">
+  <path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/>
+</svg>
+    </div>
+    <div class="texte">
+      <p><strong>Bonjour, moi c'est Paradoxe Makwisa !</strong><br>
+  <strong>Développeur Web débutant</strong><br>
+  Passionné par le numérique et la programmation, je conçois des expériences web modernes et interactives.<br>
+<strong>Coder • Créer • Innover</strong>
+</p>
+    </div>
+    <button class="fermer">Fermer </button>
+  </div>
+  
+  <button class="btn">À propos</button>
+  <div id="propos">
+    <div class="icone">
+    <svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 448 512"
+     width="24"
+     height="24"
+     fill="currentColor">
+  <path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/>
+</svg>
+    </div>
+    <div class="texte">
+      <p>À propos de moi
+
+<p>Je suis <strong>Paradoxe Makwisa</strong>, étudiant et développeur web débutant, passionné par l'informatique et les nouvelles technologies.</p>
+<br>
+<p>Je m'intéresse particulièrement à la <strong> programmation, au développement web et à la création d'applications numériques</strong>.</p>
+<br>
+<p>Toujours désireux d'apprendre, je développe progressivement mes compétences à travers la pratique et la réalisation de projets personnels.</p>
+<br>
+<strong>Mon ambition : évoluer dans le monde du développement informatique et transformer mes idées en solutions concrètes</strong>.</p>
+    </div>
+    <button class="fermer">Fermer</button>
+  </div>
+ 
+  </main>
+  
+  <script>
+    const accueil = document.querySelector("#accueil");
+const propos = document.querySelector("#propos");
+
+const boutons = document.querySelectorAll(".btn");
+const fermetures = document.querySelectorAll(".fermer");
+
+// Ouvrir Accueil
+boutons[0].addEventListener("click", () => {
+  accueil.classList.add("active");
+});
+
+// Fermer Accueil
+fermetures[0].addEventListener("click", () => {
+  accueil.classList.remove("active");
+});
+
+// Ouvrir À propos
+boutons[1].addEventListener("click", () => {
+  propos.classList.add("active");
+});
+
+// Fermer À propos
+fermetures[1].addEventListener("click", () => {
+  propos.classList.remove("active");
+});
+  </script>
+</body>
+
+</html>

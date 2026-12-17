@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  width: 100%;
+  height: 100vh;
+  background-color: #0f172a;
+  color: white;
+}
+header {
+  height: 4rem;
+  background-color: #0f172a;
+  padding: 0 1rem;
+  text-align: center;
+  display: flex;
+  justify-content: space-between ;
+  align-items: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  position: sticky;
+  top: 0; 
+  z-index: 100;
+  width: 100%;
+  text-align: center;
+}
+main {
+  width: 100%;
+  height: auto;
+  padding: 1rem;
+  border-radius: 5px;
+}
+main .bon {
+  Color: blue;
+}
+main .texte {
+  color: black;
+  font-weight: 500;
+}
+strong {
+  font-weight: 900;
+}
+main .btn {
+  background-color: skyblue;
+  color: white;
+  width: 100px;
+  height: 50px;
+  border: 2px solid white;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-weight: 600;
+}
+main .btn:active {
+  transform: scale(0.20);
+}
+#accueil {
+  background: #fff;
+  gap: 10px;
+  padding: 1rem;
+  border-radius: 12px;
+  display: none;
+  animation: apparition 0.3s ease-in;
+}
+#accueil .icone {
+  background-color: #4CA14C;
+  color: #fff;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  border-radius: 50%;
+}
+#propos {
+  background: #fff;
+  gap: 10px;
+  padding: 1rem;
+  border-radius: 12px;
+  display: none;
+  animation: apparition 0.3s ease-in;
+}
+#propos .icone {
+  background-color: #4CA14C;
+  color: #fff;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  border-radius: 50%;
+}
+img {
+  border-radius: 1rem;
+  width: 50%;
+  display: block;
+  margin: auto;
+}
+@keyframes apparition {
+  0% {
+    opacity: 0;
+    transform: translateY(100px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+#accueil.active {
+  display: flex;
+}
+#propos.active {
+  display: flex;
+}
+.fermer {
+  background-color: skyblue;
+  color: white;
+  width: 100px;
+  height: 50px;
+  border: 2px solid white;
+  border-radius: 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  font-weight: 600;
+}
+main .fermer:active {
+  transform: scale(0.20);
+}
